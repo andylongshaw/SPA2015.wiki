@@ -20,4 +20,5 @@ For example, assuming a table for Customers and a table for Suppliers both conta
     ORDER BY City;
 
 ## References
-[MySQL 5.6 syntax reference] (http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
+* [MySQL 5.6 syntax reference] (http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
+* [W3 Schools sql tutorial] (http://www.w3schools.com/sql/default.asp)
