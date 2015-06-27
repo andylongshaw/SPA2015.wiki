@@ -3,8 +3,8 @@ This wiki contains resources to help you in the [Getting Inside Common Web Secur
 
 Once you have followed this guide, you will have a VM running with a copy of the MUtillidae insecure web app:
 
-* The VM will be called spa2015owasp
-* The URL to access the Mutillidae application is http://<VM IP address>/mutillidae/
+* The VM will be called **spa2015owasp**
+* The URL to access the Mutillidae application is **http://<VM IP address>/mutillidae/**
 
 #### USB folder
 To build an environment you will need a copy of the USB. This contains:
