@@ -10,32 +10,37 @@ To prepare an environment for the exercises, copy the contents of the USB drive 
 * If you already had Java installed and 'java -version' returned a version that is lower than 1.6 you will need to install a newer version from the Java folder
 
 ### Check for VirtualBox
-* On Windows, open 'Control Panel -> Programs and Features' and look for 'Oracle VM VirtualBox'
-* If VirtualBox is not installed or it is an old version then install it from the USB drive software (there are installers for different operating systems in the VirtualBox folder)
+* Check if you have it already installed
+  * On Windows, open 'Control Panel -> Programs and Features' and look for 'Oracle VM VirtualBox'
+  * On a MAC look in 'Applications' for 'VirtualBox.app'
+* If VirtualBox is not installed or it is an old version then install it from the VirtualBox folder (there are installers for different operating systems)
 
 ### Import the VM image
 * Launch VirtualBox
-* Select ‘File -> Import Appliance’ and select the VM image SPA2015OWASP.ova from the USB drive software then click ‘Next -> Import'
+* Select ‘File -> Import Appliance’ and select the VM image **SPA2015OWASP.ova** from the USB drive folder then click ‘Next -> Import'
 
-### Start the virtual machine
+### Start the VM
+* In VirtualBox you should see a VM called SPA2015_OWASP
+* Select this VM and click the green 'Start' arrow
 * If you get an error message, opt to configure the network settings.
   * Select a bridged adaptor
   * If this is unfamiliar territory then call for help!
-
+* Once the VM has booted up, you should have a window with a login prompt
 
 ### Check the VM IP address
-* Log into the VM using the user vagrant password vagrant
-* The IP address of the machine should be displayed in the motd as you log in (probably 192.168.0.45)
+* Log into the VM using the user **vagrant** password **vagrant**
+* The IP address of the machine should be displayed as one of the messages as you log in (something like 192.168.0.45)
+* Make a note of this IP address as you will need it to access Mutillidae
 * Log out of the VM (exit or ^D)
 
 ### Check access to Mutillidae
-* Open a browser and enter the URL http://<IP-ADDRESS>/mutillidae
-* If prompted to configure the database, click on the Reset DB link offered
+* Open a browser and enter the URL **http://VM-IP-ADDRESS/mutillidae**
+* If prompted to configure the database, click on the **Reset DB** link offered
 * You should see the Mutillidae home screen
 
-### Run up burpsuite
+### Run up BurpSuite
 * From the command line, cd to the folder where you copied the USB drive software
-* Run the burp shell/batch file you find in there
-* You should get a Java-based GUI application running up - this is burpsuite
+* Run the burp shell/batch file you find in there (burp.sh or burp.bat depending on your operating system)
+* You should get a Java-based GUI application running up - this is BurpSuite
 
-Next steps will be configuring your browser to talk to burpsuite...
+The next steps will be configuring your browser to talk to BurpSuite...
