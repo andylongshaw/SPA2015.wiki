@@ -10,6 +10,6 @@ During the course of the exercises you will need to use your skills in various w
 
 * [HTML Forms] (HTML Forms)
 * HTML [URL Encoding] (HTML URL Encoding)
-* [JavaScript functions] in HTML (JavaScript functions in HTML)
+* [JavaScript functions] (JavaScript functions in HTML) in HTML
 * [MySQL reference] (MySQL reference) sheet and general info
 * [Intro to BurpSuite] (Intro to BurpSuite)
