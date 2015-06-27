@@ -14,10 +14,10 @@ The UNION operator is used to combine the result-set of two or more SELECT state
 
 For example, assuming a table for Customers and a table for Suppliers both containing a City field, the following will extract all cities:
  
-> SELECT City FROM Customers
-> UNION
-> SELECT City FROM Suppliers
-> ORDER BY City;
+    SELECT City FROM Customers
+    UNION
+    SELECT City FROM Suppliers
+    ORDER BY City;
 
 ## References
 [MySQL 5.6 syntax reference] (http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
