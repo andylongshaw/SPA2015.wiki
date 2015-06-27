@@ -1,6 +1,9 @@
 [Home] (Home)
 
-Before you can use BurpSuite you need to [configure your browser to work with it] (https://support.portswigger.net/customer/portal/articles/1783055-configuring-your-browser-to-work-with-burp).
+Before you can use BurpSuite you need to 
+
+* [configure your browser to work with it] (https://support.portswigger.net/customer/portal/articles/1783055-configuring-your-browser-to-work-with-burp)
+* [check that your browser works with BurpSuite] (https://support.portswigger.net/customer/portal/articles/1783071-checking-your-browser-proxy-configuration) - use **http://VM-IP-ADDRESS/mutillidae** as your target URL
 
 Intro to BurpSuite (proxy, repeater and encoder/decoder)
 
