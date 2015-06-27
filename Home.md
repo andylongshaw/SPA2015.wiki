@@ -2,6 +2,8 @@
 
 ## VM Installation
 
+[Installation notes] (Installation notes)
+
 ## Using the VM
 The URL to access the Mutillidae application is http://<VM IP address>/mutillidae/
 
