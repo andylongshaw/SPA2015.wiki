@@ -1,3 +1,5 @@
+[Home] (Home)
+
 Follow the steps below.
 
 * Copy the contents of the USB drive to a suitable location on your hard drive
