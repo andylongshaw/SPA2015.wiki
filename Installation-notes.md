@@ -43,4 +43,4 @@ To prepare an environment for the exercises, copy the contents of the USB drive 
 * Run the burp shell/batch file you find in there (burp.sh or burp.bat depending on your operating system)
 * You should get a Java-based GUI application running up - this is BurpSuite
 
-The next steps will be configuring your browser to talk to BurpSuite...
+The next steps will be [configuring your browser to talk to BurpSuite...](Intro to BurpSuite)
