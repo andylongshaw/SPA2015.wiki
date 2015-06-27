@@ -6,8 +6,8 @@ To prepare an environment for the exercises, copy the contents of the USB drive 
 * To run BurpsSuite, you will need a version of Java that is 1.6 or later
 * Open a command line and type ‘java -version'
 * If java is not found, install it from the USB drive software (there are installers for different operating systems in the Java folder)
-* Once it is installed, try again running it in the command line window (you may need to close and re-open the command line window)
-* If you get a version that is lower than 1.6 you will need to install a newer version from the USB drive software
+* Once it is installed, try again running it in the command line window (you may need to close and re-open the command line window to make sure Java is on your path)
+* If you already had Java installed and 'java -version' returned a version that is lower than 1.6 you will need to install a newer version from the Java folder
 
 ### Check for VirtualBox
 * On Windows, open 'Control Panel -> Programs and Features' and look for 'Oracle VM VirtualBox'
