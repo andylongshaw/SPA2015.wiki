@@ -1,15 +1,34 @@
 ## Getting Inside Common Web Security Threats
 
-### VM Installation
+#### USB folder
+To build an environment you will need a copy of the USB. This contains:
+
+* a VirtualBox VM image
+  * SPA2015_OWASP.ova
+* VirtualBox to run it in
+  * VirtualBox 4.3.28 for Windows
+  * VirtualBox 4.3.28 for MacOS
+  * For Linux users, you need to be [specific about what flavour you are using] (https://www.virtualbox.org/wiki/Linux_Downloads)
+* Burpsuite
+  * Burpsuite free 1.6.01
+  * burp.sh to run it
+* Java
+  * Windows 32-bit
+  * Windows 64-bit
+  * ManOS 64-bit
+  * Linux 64-bit
+  * Linux 32-bit
+
+#### VM Installation
 
 [Installation notes] (Installation notes)
 
-### Using the VM
+#### Using the VM
 The URL to access the Mutillidae application is http://<VM IP address>/mutillidae/
 
 Hostname: spa2015owasp
 
-### Crib sheets
+#### Crib sheets
 During the course of the exercises you will need to use your skills in various web-based technologies. If yours are a little rusty (or you never quite got round to looking at technology X) then the crib sheets below might help you out a little.
 
 * [HTML Forms] (HTML Forms)
