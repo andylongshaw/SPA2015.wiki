@@ -23,6 +23,12 @@ For example, assuming a table for Customers and a table for Suppliers both conta
     SELECT City FROM Suppliers
     ORDER BY City;
 
+## Concatenating values
+You can use CONCAT to concatenate a set of values, for example:
+
+    CONCAT(customer_number, ' ', surname);
+
+
 ## References
 * [MySQL 5.6 syntax reference] (http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
 * [W3 Schools sql tutorial] (http://www.w3schools.com/sql/default.asp)
