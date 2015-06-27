@@ -1,4 +1,5 @@
 ## Getting Inside Common Web Security Threats
+This wiki contains resources to help you in the [Getting Inside Common Web Security Threats] (http://www.spaconference.org/spa2015/sessions/session631.html) session being run at SPA2015.
 
 #### USB folder
 To build an environment you will need a copy of the USB. This contains:
