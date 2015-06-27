@@ -3,11 +3,11 @@ Some things you may find useful.
 ## Basic SELECT syntax
 Example of a simple select:
 
-> SELECT * from users where name = ’fred’
+    SELECT * from users where name = ’fred’
 
 You can use logical operators on this such as AND and OR:
 
-> SELECT * from users where name = ’fred’ OR uid = 4
+    SELECT * from users where name = ’fred’ OR uid = 4
 
 ## UNION syntax
 The UNION operator is used to combine the result-set of two or more SELECT statements. Each SELECT statement must have the same number of columns and the columns must have similar data types.
