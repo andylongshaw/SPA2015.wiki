@@ -1,6 +1,11 @@
 ## Getting Inside Common Web Security Threats
 This wiki contains resources to help you in the [Getting Inside Common Web Security Threats] (http://www.spaconference.org/spa2015/sessions/session631.html) session being run at SPA2015.
 
+Once you have followed this guide, you will have a VM running with a copy of the MUtillidae insecure web app:
+
+* The VM will be called spa2015owasp
+* The URL to access the Mutillidae application is http://<VM IP address>/mutillidae/
+
 #### USB folder
 To build an environment you will need a copy of the USB. This contains:
 
@@ -20,14 +25,8 @@ To build an environment you will need a copy of the USB. This contains:
   * Linux 64-bit
   * Linux 32-bit
 
-#### VM Installation
-
-[Installation notes] (Installation notes)
-
-#### Using the VM
-The URL to access the Mutillidae application is http://<VM IP address>/mutillidae/
-
-Hostname: spa2015owasp
+#### Installing and using the VM
+Once you have a copy of the USB resources, follow the [installation notes] (Installation notes) to get a working installation of Mutillidae
 
 #### Crib sheets
 During the course of the exercises you will need to use your skills in various web-based technologies. If yours are a little rusty (or you never quite got round to looking at technology X) then the crib sheets below might help you out a little.
