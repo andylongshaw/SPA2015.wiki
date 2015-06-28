@@ -4,7 +4,7 @@
 Most client-side functionality in Web applications is based on JavaScript running in the browser. You can get the browser to trigger your JavaScript in various ways. Once of the most common ways is to call it from an **onclick** event handler on an HTML form as shown below:
 
     <input type="button" onclick="javascript:alert(this.form.username.value + ' ' +
-                                                  this.form.password.value);" value="Submit">
+                                              this.form.password.value);" value="Submit">
 
 This example shows how you could call the JavaScript **alert* function which displays its parameter to the user in a messagebox.
 
