@@ -27,14 +27,17 @@ For example, if we wanted to send the username and password entered by the user 
 Then create an instance of **XMLHttpRequest**:
 
     var req = new XMLHttpRequest(); 
+
+Then define the type of request we want (POST) and the content type (application/x-www-form-urlencoded) using the **open** and **setRequestHeader** methods respectively: 
 		
     req.open("post", "http://192.168.0.45/mutillidae/index.php?page=capture-data.php", true);
-
     req.setRequestHeader("Content-Type", "application/x-www-form-urlencoded"); 
+
+Finally, you can send your message to the server:
 
     req.send(userinfo);		
 
-For example, if we wanted the 
+**HERE** For example, if we wanted the [readyState] (http://www.w3schools.com/ajax/ajax_xmlhttprequest_onreadystatechange.asp)
 
     req.onreadystatechange = function() { 
 
