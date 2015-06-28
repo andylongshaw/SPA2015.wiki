@@ -1,3 +1,5 @@
+[Home](Home)
+
 Some things you may find useful.
 
 ## Basic SELECT syntax
