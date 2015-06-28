@@ -1,34 +1,59 @@
 [Home] (Home)
 
-Javascript examples including embedding in HTML
+## Triggering JavaScript from HTML
+Most client-side functionality in Web applications is based on JavaScript running in the browser. You can get the browser to trigger your JavaScript in various ways. Once of the most common ways is to call it from an **onclick** event handler on an HTML form as shown below:
 
-
-
-		function saveUserData(theForm){
-			try{ 
-				var userinfo = "username=" + theForm.username.value + "&password=" + theForm.password.value;
-
-				var req = new XMLHttpRequest(); 
-				req.onreadystatechange = function(){ 
-					if(req.readyState == 4){ 
-						theForm.parentNode.style.display="none"; 
-					}
-				};
-		
-				req.open("post", "http://192.168.0.45/mutillidae/index.php?page=capture-data.php", true);
-				req.setRequestHeader("Content-Type", "application/x-www-form-urlencoded"); 
-				req.send(userinfo);		
-			}catch(e){ 
-				alert(e.message);
-			};
-		};
-
-## Triggering JavaScript
-You can get the browser to trigger your JavaScript in various ways. Once of the most common ways is to call it from an **onclick** event handler on an HTNML form as shown below:
-
-    <input type="button" onclick="javascript:alert(this.form.username.value + ' ' + this.form.password.value);" value="Submit">
+    <input type="button" onclick="javascript:alert(this.form.username.value + ' ' +
+                                                          this.form.password.value);" value="Submit">
 
 This example shows how you could call the JavaScript **alert* function which displays its parameter to the user in a messagebox.
+
+## JavaScript in the browser
+To perform more complex tasks you can define a JavaScript function in a **script** element:
+
+    <script>
+      function saveUserData(theForm) {
+        alert(theForm.username.value + ' ' + theForm.password.value);
+      };
+    </script>
+
+## POSTing to a server in JavaScript
+The simplest and most transparent way to post data back to a server in JavaScript is to use the **XMLHttpRequest** object.
+
+For example, if we wanted to send the username and password entered by the user back to the server, we could create the message:
+
+    var userinfo = "username=" + theForm.username.value + "&password=" + theForm.password.value;
+
+Then create an instance of **XMLHttpRequest**:
+
+    var req = new XMLHttpRequest(); 
+		
+    req.open("post", "http://192.168.0.45/mutillidae/index.php?page=capture-data.php", true);
+
+    req.setRequestHeader("Content-Type", "application/x-www-form-urlencoded"); 
+
+    req.send(userinfo);		
+
+For example, if we wanted the 
+
+    req.onreadystatechange = function() { 
+
+      if (req.readyState == 4) { 
+        theForm.parentNode.style.display="none";
+      }
+
+    };
+
+Quite often these days people will use JavaScript libraries like JQuery to do most of the grunt work for the transmission, encoding and error handling, but all this is essentially doing is wrapping the XMLHttpRequest for you.
+
+## Error handling
+Since the XMLHttpRequest can generate exceptions if the call fails you should surround it with a try/catch block to catch the exception and inform the user of the error:
+
+    try { 
+      ...
+    } catch(e) { 
+      alert(e.message);
+    };
 
 ## References
 * W3 Schools [JavaScript Tutorial] (http://www.w3schools.com/js/default.asp)
