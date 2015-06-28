@@ -22,9 +22,10 @@ To prepare an environment for the exercises, copy the contents of the USB drive 
 ### Start the VM
 * In VirtualBox you should see a VM called SPA2015_OWASP
 * Select this VM and click the green 'Start' arrow
-* If you get an error message, opt to configure the network settings.
+* If you get an error message about network settings, opt to configure the network settings.
   * Select a bridged adaptor
   * If this is unfamiliar territory then call for help!
+* If you get an error message about finding a shared folder called **vagrant** just click **OK**
 * Once the VM has booted up, you should have a window with a login prompt
 
 ### Check the VM IP address
