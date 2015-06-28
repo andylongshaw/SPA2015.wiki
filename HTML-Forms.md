@@ -57,3 +57,4 @@ Things you might want to do:
 
 ## Reference
 * W3 Schools [HTML reference] (http://www.w3schools.com/html/default.asp)
+* W3 Schools [CSS reference] (http://www.w3schools.com/css/default.asp)
