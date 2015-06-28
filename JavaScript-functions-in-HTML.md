@@ -4,7 +4,7 @@
 Most client-side functionality in Web applications is based on JavaScript running in the browser. You can get the browser to trigger your JavaScript in various ways. Once of the most common ways is to call it from an **onclick** event handler on an HTML form as shown below:
 
     <input type="button" onclick="javascript:alert(this.form.username.value + ' ' +
-                                              this.form.password.value);" value="Submit">
+                                          this.form.password.value);" value="Submit">
 
 This example shows how you could call the JavaScript **alert* function which displays its parameter to the user in a messagebox.
 
@@ -22,7 +22,8 @@ The simplest and most transparent way to post data back to a server in JavaScrip
 
 For example, if we wanted to send the username and password entered by the user back to the server, we could create the message:
 
-    var userinfo = "username=" + theForm.username.value + "&password=" + theForm.password.value;
+    var userinfo = "username=" + theForm.username.value + 
+                                          "&password=" + theForm.password.value;
 
 Then create an instance of **XMLHttpRequest**:
 
