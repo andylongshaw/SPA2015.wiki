@@ -31,7 +31,9 @@ Then create an instance of **XMLHttpRequest**:
 
 Then define the type of request we want (POST) and the content type (application/x-www-form-urlencoded) using the **open** and **setRequestHeader** methods respectively: 
 		
-    req.open("post", "http://192.168.0.45/mutillidae/index.php?page=capture-data.php", true);
+    req.open("post", 
+             "http://192.168.0.45/mutillidae/index.php?page=capture-data.php", 
+             true);
     req.setRequestHeader("Content-Type", "application/x-www-form-urlencoded"); 
 
 Finally, you can send your message to the server:
