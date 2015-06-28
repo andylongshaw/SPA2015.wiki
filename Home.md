@@ -31,8 +31,9 @@ Once you have a copy of the USB resources, follow the [installation notes] (Inst
 #### Crib sheets
 During the course of the exercises you will need to use your skills in various web-based technologies. If yours are a little rusty (or you never quite got round to looking at technology X) then the crib sheets below might help you out a little.
 
+* [MySQL reference] (MySQL reference) sheet and general info
+* Some basic [Unix/Linux commands] (Unix commands)
 * [HTML Forms] (HTML Forms)
 * HTML [URL Encoding] (HTML URL Encoding)
 * [JavaScript functions] (JavaScript functions in HTML) in HTML
-* [MySQL reference] (MySQL reference) sheet and general info
 * [Intro to BurpSuite] (Intro to BurpSuite)
