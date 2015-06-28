@@ -37,14 +37,15 @@ Finally, you can send your message to the server:
 
     req.send(userinfo);		
 
-**HERE** For example, if we wanted the [readyState] (http://www.w3schools.com/ajax/ajax_xmlhttprequest_onreadystatechange.asp)
+## Event handling
+When you send information to a remote location, you may want to do other actions when the request has completed. The **XMLHttpRequest** maintains a [readyState property] (http://www.w3schools.com/ajax/ajax_xmlhttprequest_onreadystatechange.asp) which will be set to **4** when the call has completed. You can hook up an event handler to monitor changes to this property by assigning a JavaScript function to the **onreadystatechange** function of the **XMLHttpRequest**.
+
+For example, if our script was triggered from a **form** in a **div** and we wanted to hide the **div** when the request has completed, we could write a function like this:
 
     req.onreadystatechange = function() { 
-
       if (req.readyState == 4) { 
         theForm.parentNode.style.display="none";
       }
-
     };
 
 Quite often these days people will use JavaScript libraries like JQuery to do most of the grunt work for the transmission, encoding and error handling, but all this is essentially doing is wrapping the XMLHttpRequest for you.
